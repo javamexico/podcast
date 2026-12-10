@@ -11,7 +11,7 @@
 * State of Java, según Datadog https://www.datadoghq.com/state-of-java/
 
 ## Repos vergas
-* 
+* AWS Emulator https://github.com/aws/aws-emulator
 
 ## JEPs prrrrros
 * Por fin, y después de 7 previews llegará "Structured Concurrency" como feature final en JDK 28 (marzo de 2027). https://openjdk.org/jeps/543
