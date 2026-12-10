@@ -1,4 +1,4 @@
-039 - Noviembre 2026
+039 - Diciembre 2026
 --
 
 ## Avisos parroquiales
